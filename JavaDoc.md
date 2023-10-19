@@ -2,7 +2,8 @@
 [Link do strony narzędzia JavaDoc](https://docs.oracle.com/javase/9/javadoc/javadoc-command.htm)
 
 # Instalajca
-**Tip** To narzędzie jest dostarczane wraz z JDK przez firmę Oracle
+:::note 
+To narzędzie jest dostarczane wraz z JDK przez firmę Oracle
 
 # Użycie
 **Tip**
