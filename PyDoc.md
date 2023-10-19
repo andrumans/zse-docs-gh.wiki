@@ -9,7 +9,7 @@ pip install pydoc
 python3 -m pip install pydoc
 ```
 
-##Użycie
+## Użycie
 Gdy moduł pydoc jest zarejestrowany jako aplikacja w systemie opercyjnym:
 ```
 pydoc -w MojaKlasa
