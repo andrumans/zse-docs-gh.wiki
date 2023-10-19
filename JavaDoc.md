@@ -5,11 +5,6 @@
 To narzędzie jest dostarczane wraz z JDK przez firmę Oracle
 
 # Użycie
-**Tip**
-`javadoc [packages|source-files] [options][@files]
+`sus`
 
-javadoc MojaKlasa.java
-
-javadoc *.java`
-
-#Wynik
+# Wynik
