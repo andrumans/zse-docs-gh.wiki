@@ -2,7 +2,7 @@
 
 link: [Sphinx tool](https://www.sphinx-doc.org/en/master/usage/quickstart.html)
 
-##Instalacja
+## Instalacja
 
 To narzędzie jest dostępne jako moduł do instalacji z managera pakietów `pip` przez społeczność Python'a
 
@@ -11,7 +11,7 @@ pip install sphinx
 python3 -m pip install sphinx
 ```
 
-##Użycie
+## Użycie
 
 ```
 sphinx-quickstart
@@ -19,4 +19,4 @@ sphinx-build -b [format] [sourcedir] [builddir]
 sphinx-build -b html katalogKlas mojaDokumentacja
 ```
 
-##Wynik
+## Wynik
