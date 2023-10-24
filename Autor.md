@@ -1,22 +1,7 @@
 # 4Tr Jakub Czarnak
 
-<style>
-.custom-list {
-  list-style-type: none;
-}
-
-.custom-list li::before {
-  content: "\2022";
-  color: red;
-  font-weight: bold;
-  display: inline-block;
-  width: 1em;
-  margin-left: -1em;
-}
-</style>
-
 <ul class="custom-list">
-<li>First item</li>
-<li>Second item</li>
-<li>Third item</li>
+<li>Email: Jakub.czarnak@zsegw.pl</li>
+<li>Phone: 789-456-123</li>
+<li>Link RtD:/li>
 </ul>
