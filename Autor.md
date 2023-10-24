@@ -1,1 +1,1 @@
-# Autor - Jakub Czarnak
+# 4Tr Jakub Czarnak
